@@ -7,7 +7,7 @@ from GPT_chat import convert
 from GPT_chat import spilit
 from GPT_chat import readexistans
 from Config import config
-# from GPT_chat import Llama3chat
+from GPT_chat import Llama3chat
 from z3 import *
 
 openai.api_key = "******************************************************"

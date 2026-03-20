@@ -12,7 +12,7 @@ class Config:
     PROMPT="full"
 
     # GPT4 GPT4Turbo GPT3.5Turbo Llama3 Man Exist
-    LLM="GPT3.5Turbo"
+    LLM="Llama3"
 
     timeout_seconds = 5
     
