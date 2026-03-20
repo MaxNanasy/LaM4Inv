@@ -17,7 +17,7 @@ if __name__ == "__main__":
     benchmarks_g_path = r"Benchmarks/Linear/c_graph/"
     benchmarks_s_path = r"Benchmarks/Linear/c_smt2/"
     results = []
-    for i in range(228,229):
+    for i in range(1,317):
         #1-2 #3-6 #7-14 #15-22 #23-24 #25-34 #35-37 #38-39 #40-62 #63-70 #71-82 #83-86 #87-90 #91-92
         #93-100 #101-105 #106-109 #110-123 #124-127 #128-129 #130-132 #133
         gfilename = str(i) + ".c.json"
